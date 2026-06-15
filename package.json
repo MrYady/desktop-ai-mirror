@@ -1,0 +1,19 @@
+{
+  "name": "ollama-overlay-test",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && electron ."
+  },
+  "dependencies": {
+    "ollama": "^0.5.0"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "@types/node": "20.11.0" 
+  }
+}
